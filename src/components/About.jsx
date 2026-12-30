@@ -5,7 +5,7 @@ const About = () => {
   const { currentMode } = useProjects();
 
   const aboutTexts = {
-    0: "I'm a product designer who blends research, interaction design, and visual craft to create useful digital experiences.",
+    0: "I'm a product designer and full-stack developer who blends research, interaction design, and visual craft to create useful digital experiences.",
     1: "I'm a full-stack developer passionate about building robust, scalable applications with modern technologies and best practices.",
     2: "I'm a digital marketing specialist focused on data-driven strategies that drive growth and engagement across multiple channels.",
     3: "I'm a graphic designer creating compelling visual identities and brand experiences that resonate with target audiences."
